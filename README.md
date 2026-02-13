@@ -1,0 +1,1 @@
+# lynxsoftw.clientes.sln
